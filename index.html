@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Finder</title>
+
+    <!-- Font Awesome 图标 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1><i class="fa-solid fa-utensils"></i> Recipe Finder</h1>
+        <p>Find delicious recipes from around the world</p>
+        <p class="api-link">
+          Data from
+          <a href="https://www.themealdb.com/api.php" target="_blank"
+            >TheMealDB🧑‍🍳</a
+          >
+        </p>
+      </header>
+
+      <div class="search-bar">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search for meals or keywords"
+        />
+        <button id="search-btn">Search</button>
+      </div>
+
+      <p id="error-container" class="error hidden"></p>
+      <h2 id="result-heading"></h2>
+
+      <div id="meals" class="meals-container"></div>
+
+      <!-- 菜单详情 -->
+      <div id="meal-details" class="meal-details hidden">
+        <button id="back-btn" class="back-btn">
+          <i class="fa-solid fa-arrow-left"></i> Back
+        </button>
+        <div class="meal-details-content"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
